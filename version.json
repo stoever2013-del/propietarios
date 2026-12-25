@@ -1,0 +1,9 @@
+{
+  "app": "mi-depa",
+  "package": "mx.midepa.propietarios",
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apk": "https://github.com/stoever2013-del/propietarios/releases/download/v1.1/MiDepa-1.1.apk",
+  "sha256": "840a84ce0da2084f349f67a27a7d3df8501b25512a9245c03bd560d554951351",
+  "certificado_sha256": "8c920f73c0cc685c8717347e326e662f8ba7e67acef067e28c85c8816fa8b28f"
+}
