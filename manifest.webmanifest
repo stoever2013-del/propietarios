@@ -1,0 +1,10 @@
+{
+  "name": "Casa Stoever",
+  "short_name": "Casa Stoever",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0A1730",
+  "theme_color": "#000000",
+  "icons": [{ "src": "icono.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
